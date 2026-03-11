@@ -1,0 +1,5 @@
+google-genai
+jinja2
+weasyprint
+requests
+psycopg2-binary
